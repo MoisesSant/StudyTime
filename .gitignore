@@ -1,0 +1,41 @@
+# Build & Rust artifacts (binaries, debug symbols / .pdb with local paths)
+/target/
+**/*.rs.bk
+*.pdb
+
+# Local databases & runtime data
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Environment variables, secrets & private configs
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+
+# Logs & temporary files
+*.log
+*.tmp
+tmp/
+temp/
+
+# IDEs & editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Optional local notes / personal test vaults
+*.local.*
+vault/

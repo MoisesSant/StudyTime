@@ -1,0 +1,40 @@
+[package]
+name = "study_time"
+version = "0.1.0"
+edition = "2024"
+description = "Personal productivity and study management desktop app integrated with Obsidian."
+
+[dependencies]
+gpui = { package = "gpui-pre", version = "0.3.15" }
+gpui_platform = { package = "gpui-pre-platform", version = "0.3.15" }
+raw-window-handle = "0.6"
+chrono = { version = "0.4", features = ["serde"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+anyhow = "1"
+notify = "8"
+notify-debouncer-mini = "0.6"
+rusqlite = { version = "0.32", features = ["bundled"] }
+tray-icon = "0.20"
+open = "5"
+dirs = "6"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.62", features = [
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_System_Threading",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_System_Registry",
+    "UI_Notifications",
+    "Data_Xml_Dom",
+] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[build-dependencies]
+winresource = "0.1"
